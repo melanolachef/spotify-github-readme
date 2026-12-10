@@ -1,0 +1,20 @@
+{
+  "name": "spotify-github-readme",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dynamic Spotify Now Playing SVG card for GitHub READMEs on Vercel Serverless",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "vercel dev",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import ./tests/resolve-ts.mjs --test tests/*.test.ts",
+    "token": "node scripts/get-refresh-token.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
